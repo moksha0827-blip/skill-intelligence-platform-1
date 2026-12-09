@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Statistical Skill Intelligence Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <nav aria-label="Main">
+        <div class="logo">
+            Skill Intelligence & Learning Platform
+            <small>SIH 26101 · MoSPI · iGOT Karmayogi</small>
+        </div>
+
+        <a data-r="learner" href="#profile">Learner profile</a>
+        <a data-r="learner" href="#dashboard">Competency & skill-gap dashboard</a>
+        <a data-r="learner" href="#competency">Competency assessment</a>
+        <a data-r="learner" href="#learning">Personalized learning path</a>
+        <a data-r="learner" href="#quiz">AI quiz generator</a>
+        <a data-r="learner" href="#assistant">AI assistant</a>
+        <a data-r="learner" href="#workflow">Assessment workflow</a>
+        <a data-r="admin" href="#admin">Admin analytics</a>
+
+        <div style="padding:12px 8px;display:grid;gap:8px">
+            <button class="alt" id="out">Sign out</button>
+            <button class="alt" id="theme">Switch theme</button>
+        </div>
+    </nav>
+
+    <main id="view"></main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
